@@ -1,0 +1,7 @@
+VERSION: "1.0",
+GAME_VERSION_MAJOR: 70,
+GAME_VERSION_MINOR: 00,
+NAME: "Prod Balanceada",
+DESC: "4x nas minas e 2x no restante",
+AUTHOR: "jimgueds",
+INFO: "Só isso mesmo",
